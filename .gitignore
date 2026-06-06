@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+venv311/
+venv_backend/
+
+# Environment Variables
+.env
+
+# Dataset
+ml/data/
+
+# Models
+*.pt
+*.pth
+*.pkl
+
+# Frontend
+frontend/node_modules/
+
+# VS Code
+.vscode/
